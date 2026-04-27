@@ -1,0 +1,12 @@
+/* Hide all elements
+* {
+    visibility: hidden;
+}
+
+/* Make links and their content visible */
+/* a, a * {
+    visibility: visible;
+} */ 
+ .accordion-section{
+    display:none;
+ }
